@@ -1,0 +1,46 @@
+/* This targets the entire background of the website */
+body {
+    background-color: #121212; /* A cool, dark space-gray color */
+    color: #ffffff;            /* Pure white text so we can read it */
+    font-family: sans-serif;   /* Cleans up the font to look modern */
+    text-align: center;        /* Centers our title right in the middle */
+    padding-top: 50px;         /* Pushes the text down a bit so it breathes */
+}
+
+/* This makes our main title look extra special */
+h1 {
+    color: #4CAF50;            /* A beautiful money-green color for expenses! */
+}
+/* Style our input boxes */
+input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px; /* Makes the corners nice and round */
+    border: 1px solid #4CAF50; /* Gives them a money-green border */
+    background-color: #222222; /* Dark grey inside the box */
+    color: white; /* White text when you type */
+    font-size: 16px;
+}
+
+/* Style our clickable button */
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Solid green button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer; /* Makes your mouse pointer turn into a pointing hand */
+}
+
+/* Make the button glow slightly when we hover our mouse over it */
+button:hover {
+    background-color: #45a049;
+}
+
+/* Style the list where expenses will show up */
+ul {
+    list-style-type: none; /* Removes the ugly default bullet points */
+    padding: 0;
+    margin-top: 20px;
+}
